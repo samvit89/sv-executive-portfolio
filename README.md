@@ -1,6 +1,6 @@
 # Samuel Vitale Executive Portfolio
 
-First version of a personal executive portfolio website for Samuel Vitale.
+My own marketing page and executive portfolio website for Samuel Vitale.
 
 ## Stack
 
